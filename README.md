@@ -2,7 +2,7 @@
 
 # Olá, eu sou o Leandro! 👋
 
-### Também conhecido como **XxCrazy**
+### Também conhecido como **1nk**
 
 Desenvolvedor, entusiasta de tecnologia e apaixonado por criação digital, jogos e personalização de interfaces.
 
