@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">1NK — tecnologia, criatividade e experiências digitais</title>
+  <desc id="desc">Banner escuro futurista com geometria violeta e assinatura 1NK.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#09090D"/>
+      <stop offset=".58" stop-color="#11111B"/>
+      <stop offset="1" stop-color="#171329"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#C7BDFF"/>
+      <stop offset=".5" stop-color="#8B78FF"/>
+      <stop offset="1" stop-color="#5943C9"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#7863FF" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#7863FF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#A99BFF" stroke-opacity=".09" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="360" fill="url(#bg)"/>
+  <rect width="1200" height="360" fill="url(#grid)"/>
+  <ellipse cx="940" cy="170" rx="360" ry="270" fill="url(#glow)"/>
+  <path d="M810 -40L1110 360M950 -40L1250 360M720 0L990 360" stroke="#A99BFF" stroke-opacity=".12" stroke-width="1"/>
+  <path d="M0 292H1200" stroke="#A99BFF" stroke-opacity=".16"/>
+  <path d="M64 64H180M64 64V112M1136 248H1080M1136 248V296" fill="none" stroke="url(#accent)" stroke-width="2"/>
+  <rect x="82" y="92" width="5" height="150" rx="2.5" fill="url(#accent)"/>
+  <text x="116" y="186" fill="#F4F1FF" font-family="Arial, Helvetica, sans-serif" font-size="104" font-weight="800" letter-spacing="-8">1NK</text>
+  <text x="122" y="228" fill="#B8B1D4" font-family="Arial, Helvetica, sans-serif" font-size="18" letter-spacing="5">DIGITAL CREATION STUDIO</text>
+  <text x="122" y="278" fill="#E9E5F8" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="500">Tecnologia. Criatividade. Evolução.</text>
+  <g transform="translate(900 180)" fill="none" stroke="url(#accent)" stroke-width="2">
+    <path d="M0 -102L102 0L0 102L-102 0Z" opacity=".8"/>
+    <path d="M0 -72L72 0L0 72L-72 0Z" opacity=".55"/>
+    <path d="M0 -42L42 0L0 42L-42 0Z" opacity=".35"/>
+    <path d="M0 -102V-42M102 0H42M0 102V42M-102 0H-42" opacity=".55"/>
+  </g>
+  <text x="1136" y="330" text-anchor="end" fill="#8D86A9" font-family="Arial, Helvetica, sans-serif" font-size="11" letter-spacing="3">EST. 1NK / 2022</text>
+</svg>

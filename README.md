@@ -1,103 +1,112 @@
 <div align="center">
 
-# Olá, eu sou o Leandro! 👋
+<img src="assets/1nk-banner.svg" alt="1NK — tecnologia, criatividade e experiências digitais" width="100%" />
 
-### Também conhecido como **1nk**
+<br />
 
-Desenvolvedor, entusiasta de tecnologia e apaixonado por criação digital, jogos e personalização de interfaces.
+### TECNOLOGIA · DESIGN · CRIAÇÃO DIGITAL
 
-[![Status do Portfólio](https://api.netlify.com/api/v1/badges/2fc965b6-f306-429f-abfb-3691119d230f/deploy-status)](https://app.netlify.com/sites/lportoflio/deploys)
+**Transformando ideias em experiências digitais.**
 
-</div>
-
----
-
-## 🚀 Sobre mim
-
-- 👤 Meu nome é **Leandro**, mas sou conhecido na internet como **XxCrazy**.
-- 💻 Tenho interesse em desenvolvimento, tecnologia e criação de projetos digitais.
-- 🎨 Também gosto de design, personalização e ferramentas criativas.
-- 🎮 Sou apaixonado por jogos e pela cultura gamer.
-- 🌐 Estou sempre buscando aprender novas tecnologias e aprimorar minhas habilidades.
-- 🛠️ Este perfil reúne meus projetos, experiências e interesses no mundo da tecnologia.
-
----
-
-## 📊 Minhas estatísticas no GitHub
-
-<div align="center">
-
-![Estatísticas do GitHub de XxCrazy](https://github-readme-stats.vercel.app/api?username=XxCrazy1&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true&count_private=true)
+[![GitHub](https://img.shields.io/badge/GitHub-1nkn0wm-111111?style=flat-square&logo=github&logoColor=white)](https://github.com/1nkn0wm)
+[![Portfolio](https://img.shields.io/badge/Portfolio-1NK-6D5DFB?style=flat-square&logo=vercel&logoColor=white)](https://github.com/1nkn0wm/1nk-portfolio)
+![Profile](https://img.shields.io/badge/Perfil-1NK-9B8CFF?style=flat-square)
 
 </div>
 
 ---
 
-## 🧰 Minhas especialidades
+## 01 / Sobre
+
+Sou **Leandro**, também conhecido como **1nk**. Gosto de unir desenvolvimento, design e tecnologia para transformar ideias em produtos digitais funcionais e experiências bem construídas.
+
+Meu foco está em aprender continuamente, experimentar novas possibilidades e desenvolver projetos que tenham propósito — da primeira ideia à entrega.
+
+- **Desenvolvimento:** aplicações, interfaces e experiências web.
+- **Design:** identidade visual, UI/UX e direção visual.
+- **Produto:** transformar necessidades em soluções digitais.
+- **Exploração:** inteligência artificial, automação e novas tecnologias.
+
+> **Minha visão:** tecnologia não precisa ser complicada para ser poderosa. Precisa resolver algo, funcionar bem e ter identidade.
+
+## 02 / Universo 1NK
+
+A 1NK representa minha forma de criar: uma mistura de pensamento técnico, curiosidade e expressão visual. A estética é futurista e minimalista, mas o objetivo continua sendo concreto — construir coisas úteis.
 
 <div align="center">
 
-![Tecnologia](https://user-images.githubusercontent.com/109563862/198836009-073e8677-5dd2-4357-bccc-9140f6850f5b.png)
-![Tecnologia](https://user-images.githubusercontent.com/109563862/198836045-88739396-d473-47e0-a7b7-a844f7575c67.png)
-![Tecnologia](https://user-images.githubusercontent.com/109563862/198836076-7d2ec3e1-e9bb-42be-801b-07f2172cbefe.png)
-![Tecnologia](https://user-images.githubusercontent.com/109563862/198836082-a93242f5-1b88-4e4c-9fd8-b210795eed62.png)
-![Tecnologia](https://user-images.githubusercontent.com/109563862/198836094-7546186a-b665-4981-bdb1-5a9175da21a5.png)
-![Tecnologia](https://user-images.githubusercontent.com/109563862/198836293-be57445a-7c0c-4e5a-8d73-fa98385f4327.png)
-![Tecnologia](https://user-images.githubusercontent.com/109563862/198836295-4b9fd5c4-e614-47d6-8404-08b283ebe383.png)
-![Tecnologia](https://user-images.githubusercontent.com/109563862/198836297-ec5db4da-b20a-4321-b3a3-2215dc7dabce.png)
-![Tecnologia](https://user-images.githubusercontent.com/109563862/198836302-0e51d601-36b8-4cc2-8270-ea8d2a0dac5e.png)
-![Tecnologia](https://user-images.githubusercontent.com/109563862/198836325-ba49690d-ab84-47e9-9685-4a7c16986205.png)
-![Tecnologia](https://user-images.githubusercontent.com/109563862/198836327-8fafd1e7-d2c9-44c5-b85a-35b7a962ab67.png)
+| Desenvolvimento | Design | Experimentação |
+|:---:|:---:|:---:|
+| Código com propósito | Interfaces com identidade | Ideias em movimento |
+
+</div>
+
+## 03 / Em construção
+
+### 1NK Portfolio
+Portfólio digital da 1NK, reunindo serviços, projetos demonstrativos e experiências de interface.
+
+[**Explorar repositório →**](https://github.com/1nkn0wm/1nk-portfolio)
+
+### Lexi
+Projeto de assistente de escrita com foco em correção contextual, explicações e aprendizado a partir dos próprios erros. Em desenvolvimento.
+
+## 04 / Tecnologias e ferramentas
+
+Tecnologias que fazem parte dos meus estudos e projetos:
+
+<div align="center">
+
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+
+</div>
+
+## 05 / GitHub
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=1nkn0wm&show_icons=true&hide_border=true&bg_color=0D0D12&title_color=A99BFF&text_color=E8E6F0&icon_color=8B7CFF&rank_icon=github" alt="Estatísticas públicas do GitHub" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=1nkn0wm&layout=compact&hide_border=true&bg_color=0D0D12&title_color=A99BFF&text_color=E8E6F0" alt="Linguagens dos repositórios públicos" />
+
+</div>
+
+<sub>Os cartões refletem dados públicos e podem levar algum tempo para atualizar. Linguagens e estatísticas não representam, isoladamente, nível de domínio.</sub>
+
+## 06 / Fora do código
+
+Tecnologia também é repertório. Jogos, cultura gamer e personalização fazem parte das minhas referências criativas — e continuam sendo uma parte importante de quem sou.
+
+<div align="center">
+
+**Meu lado gamer**
+
+<img src="https://user-images.githubusercontent.com/109563862/198836209-d17375ef-c55a-4657-a892-ae1e5f6daeb4.png" alt="Coleção gamer 1" />
+<img src="https://user-images.githubusercontent.com/109563862/198836211-c275add2-b989-40d8-b5ad-a6ac4dfc6a63.png" alt="Coleção gamer 2" />
+<img src="https://user-images.githubusercontent.com/109563862/198836215-8e308bb7-174b-41e9-8545-68fbeffe5ffd.png" alt="Coleção gamer 3" />
+<img src="https://user-images.githubusercontent.com/109563862/198836218-44995644-e87b-43ce-9322-3748415e3d9e.png" alt="Coleção gamer 4" />
+<img src="https://user-images.githubusercontent.com/109563862/198836224-3c8e0063-3d2e-480c-9afa-d53b16253b08.png" alt="Coleção gamer 5" />
+<img src="https://user-images.githubusercontent.com/109563862/198836227-54a37169-e1da-40c8-b7da-895a16fdb185.png" alt="Coleção gamer 6" />
+<img src="https://user-images.githubusercontent.com/109563862/198836247-7fc0fc4c-b1fc-42c6-875e-76eae429336c.png" alt="Coleção gamer 7" />
+<img src="https://user-images.githubusercontent.com/109563862/198836251-9a0655d8-62f7-4c5e-be6a-660b9b10af82.png" alt="Coleção gamer 8" />
+<img src="https://user-images.githubusercontent.com/109563862/198836255-583fd66a-22d9-4f57-9c8c-787d084454e8.png" alt="Coleção gamer 9" />
 
 </div>
 
 ---
 
-## 🎮 Meus jogos e contas gamer
-
 <div align="center">
 
-![Conta gamer](https://user-images.githubusercontent.com/109563862/198836209-d17375ef-c55a-4657-a892-ae1e5f6daeb4.png)
-![Conta gamer](https://user-images.githubusercontent.com/109563862/198836211-c275add2-b989-40d8-b5ad-a6ac4dfc6a63.png)
-![Conta gamer](https://user-images.githubusercontent.com/109563862/198836215-8e308bb7-174b-41e9-8545-68fbeffe5ffd.png)
-![Conta gamer](https://user-images.githubusercontent.com/109563862/198836218-44995644-e87b-43ce-9322-3748415e3d9e.png)
-![Conta gamer](https://user-images.githubusercontent.com/109563862/198836224-3c8e0063-3d2e-480c-9afa-d53b16253b08.png)
-![Conta gamer](https://user-images.githubusercontent.com/109563862/198836227-54a37169-e1da-40c8-b7da-895a16fdb185.png)
-![Conta gamer](https://user-images.githubusercontent.com/109563862/198836247-7fc0fc4c-b1fc-42c6-875e-76eae429336c.png)
-![Conta gamer](https://user-images.githubusercontent.com/109563862/198836251-9a0655d8-62f7-4c5e-be6a-660b9b10af82.png)
-![Conta gamer](https://user-images.githubusercontent.com/109563862/198836255-583fd66a-22d9-4f57-9c8c-787d084454e8.png)
+### 1NK
+**Criando o futuro, juntos.**
 
-</div>
-
----
-
-## 🎨 Aplicativos de design que utilizo
-
-<div align="center">
-
-![Aplicativo de design](https://user-images.githubusercontent.com/109563862/198836422-4b88bb87-5f71-4c67-a0ec-a7ab4c2d4b4a.png)
-![Aplicativo de design](https://user-images.githubusercontent.com/109563862/198836426-fd5197e1-2a6c-436e-be72-382d08617840.png)
-
-</div>
-
----
-
-## 🌐 Navegadores que utilizo
-
-<div align="center">
-
-![Navegador](https://user-images.githubusercontent.com/109563862/198836377-534b1281-5ecf-44da-97ab-ffe7fe7b63de.png)
-![Navegador](https://user-images.githubusercontent.com/109563862/198836384-302affef-a5de-41ac-86a8-70932ab452b6.png)
-![Navegador](https://user-images.githubusercontent.com/109563862/198836389-b4643e10-3914-42ac-ab6b-2079afde073f.png)
-
-</div>
-
----
-
-<div align="center">
-
-![Perfil do usuário](https://user-images.githubusercontent.com/109563862/198853239-db69ca20-11a5-4908-adec-b0d04e721ac6.png)
-
-### Obrigado por visitar meu perfil! 🚀
+<sub>Construindo. Aprendendo. Evoluindo.</sub>
 
 </div>
